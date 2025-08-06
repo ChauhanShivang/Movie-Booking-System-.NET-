@@ -1,0 +1,302 @@
+[
+	{
+		"Title": "Inception",
+		"Genre": "Sci-Fi",
+		"Duration": 148,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-10T10:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "The Dark Knight",
+		"Genre": "Action",
+		"Duration": 152,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-10T12:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 120
+			}
+		]
+	},
+	{
+		"Title": "Interstellar",
+		"Genre": "Sci-Fi",
+		"Duration": 169,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-11T14:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 150
+			}
+		]
+	},
+	{
+		"Title": "The Matrix",
+		"Genre": "Sci-Fi",
+		"Duration": 136,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-12T16:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "Gladiator",
+		"Genre": "Action",
+		"Duration": 155,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-13T18:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 120
+			}
+		]
+	},
+	{
+		"Title": "Titanic",
+		"Genre": "Romance",
+		"Duration": 195,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-14T20:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "Avatar",
+		"Genre": "Sci-Fi",
+		"Duration": 162,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-15T22:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 150
+			}
+		]
+	},
+	{
+		"Title": "The Avengers",
+		"Genre": "Action",
+		"Duration": 143,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-16T10:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 120
+			}
+		]
+	},
+	{
+		"Title": "Jurassic Park",
+		"Genre": "Adventure",
+		"Duration": 127,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-17T12:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "The Lion King",
+		"Genre": "Animation",
+		"Duration": 88,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-18T14:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 80
+			}
+		]
+	},
+	{
+		"Title": "Forrest Gump",
+		"Genre": "Drama",
+		"Duration": 142,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-19T16:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "The Shawshank Redemption",
+		"Genre": "Drama",
+		"Duration": 142,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-20T18:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "Pulp Fiction",
+		"Genre": "Crime",
+		"Duration": 154,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-21T20:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 120
+			}
+		]
+	},
+	{
+		"Title": "The Godfather",
+		"Genre": "Crime",
+		"Duration": 175,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-22T22:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 150
+			}
+		]
+	},
+	{
+		"Title": "The Godfather: Part II",
+		"Genre": "Crime",
+		"Duration": 202,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-23T10:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 150
+			}
+		]
+	},
+	{
+		"Title": "The Lord of the Rings: The Fellowship of the Ring",
+		"Genre": "Fantasy",
+		"Duration": 178,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-24T12:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 150
+			}
+		]
+	},
+	{
+		"Title": "The Lord of the Rings: The Two Towers",
+		"Genre": "Fantasy",
+		"Duration": 179,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-25T14:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 150
+			}
+		]
+	},
+	{
+		"Title": "The Lord of the Rings: The Return of the King",
+		"Genre": "Fantasy",
+		"Duration": 201,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-26T16:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 150
+			}
+		]
+	},
+	{
+		"Title": "Star Wars: Episode IV - A New Hope",
+		"Genre": "Sci-Fi",
+		"Duration": 121,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-27T18:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "Star Wars: Episode V - The Empire Strikes Back",
+		"Genre": "Sci-Fi",
+		"Duration": 124,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-28T20:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "Star Wars: Episode VI - Return of the Jedi",
+		"Genre": "Sci-Fi",
+		"Duration": 131,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-29T22:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "The Terminator",
+		"Genre": "Action",
+		"Duration": 107,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-30T10:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "Terminator 2: Judgment Day",
+		"Genre": "Action",
+		"Duration": 137,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-10-31T12:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 120
+			}
+		]
+	},
+	{
+		"Title": "Back to the Future",
+		"Genre": "Sci-Fi",
+		"Duration": 116,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-11-01T14:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	},
+	{
+		"Title": "Indiana Jones and the Raiders of the Lost Ark",
+		"Genre": "Adventure",
+		"Duration": 115,
+		"ShowTimes": [
+			{
+				"StartTime": "2023-11-02T16:00:00Z",
+				"AvailableSeats": 100,
+				"Price": 100
+			}
+		]
+	}
+]
